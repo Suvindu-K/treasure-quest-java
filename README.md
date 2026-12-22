@@ -25,8 +25,7 @@ Explore a 5x5 map, collect all three treasures, avoid traps, and reach the exit 
 2. Compile the source files:
 
    ```bash
-   javac -d out src/*.java
-   ```
+javac -d out *.java   ```
 
 3. Start the game:
 
